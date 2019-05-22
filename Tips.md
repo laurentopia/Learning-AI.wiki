@@ -1,9 +1,8 @@
-More compact description of sequence networks
+More compact description of a sequence networks, instead of model.add()
 
 `model = Sequence([
    Flatten(...),
    Dense(...),
    Normalize(...),
    ...
-])
-`
+])`
