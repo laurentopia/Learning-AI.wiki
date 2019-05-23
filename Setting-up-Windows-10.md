@@ -1,17 +1,19 @@
-https://towardsdatascience.com/tensorflow-gpu-installation-made-easy-use-conda-instead-of-pip-52e5249374bc
+Don't hurt yourself with pip, instead use conda, it's automated and cpu inference is over 10x faster than the pip tensorflow. https://towardsdatascience.com/tensorflow-gpu-installation-made-easy-use-conda-instead-of-pip-52e5249374bc
 
 The summary:
-- download anaconda https://repo.anaconda.com/archive/Anaconda3-2019.03-Windows-x86_64.exe
+- install miniconda https://repo.continuum.io/miniconda/Miniconda3-4.6.14-Windows-x86_64.exe or anaconda https://repo.anaconda.com/archive/Anaconda3-2019.03-Windows-x86_64.exe
 - launch Anaconda Prompt
-- "conda create --name tf_gpu tensorflow-gpu"
-- "conda activate tf_gpu"
-- "conda install keras", "conda install matplotlib", "conda install pandas"
+- `conda create --name tf_gpu tensorflow-gpu`
+- `conda activate tf_gpu`
+- `conda install keras`, `conda install matplotlib`, `conda install pandas`
 - install Visual Code https://code.visualstudio.com/download
 - setup Visual Code
 	- create a folder and a test.py file
+	- launch Visual Code from a conda prompt 'conda run -n tf_gpu code'
 	- open file with code from the context menu
-	- there will be a message on the left pane of code, accept to open the folder
-	- code will also suggest to install the python extension
-	- when this is done, in the lower left corner there is the python version and Conda environment, select tf_gpu
+	- there will be a message on the left pane of code, accept to open the folder, this will become your Code project
+	- code will also suggest to install the python extension, do it
+	- when this is done, in the lower left corner there is the python version and Conda environment, select `('tf_gpu':conda)`
+	
 DONE!
-
+After all that, you restart and from that point onwards you won't have to launch code from conda prompt. 
