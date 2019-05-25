@@ -27,7 +27,7 @@
 
 ![good direction](https://user-images.githubusercontent.com/26075468/58364077-54bc4f00-7e63-11e9-8b3d-971d954cdd14.jpg)
 
-Now that your board is up and running, you can go to the sipeed site that'll give more indepth information https://maixpy.sipeed.com/en/get_started/upload_script.html
+Now that your board is up and running, you can go to the Sipeed site where you'll find a very well documented API https://maixpy.sipeed.com/en/get_started/upload_script.html
 
 # Install MaixPy
 
