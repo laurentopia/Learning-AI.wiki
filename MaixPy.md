@@ -26,6 +26,8 @@
 
 ![photo_2019-05-24_17-06-33](https://user-images.githubusercontent.com/26075468/58361916-a99d9c80-7e46-11e9-954d-6a9c748e6c21.jpg)
 
+Now that your board is up and running, you can go to the sipeed site that'll give more indepth information https://maixpy.sipeed.com/en/get_started/upload_script.html
+
 # Install MaixPy
 
 3. Download the MaixPy microphython binary https://github.com/sipeed/MaixPy/releases
