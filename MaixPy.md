@@ -18,13 +18,14 @@
 5. Press CTRL+C, you can now type some Python
 ![image](https://user-images.githubusercontent.com/26075468/58361152-86242300-7e41-11e9-8080-5c70cbbbf9d9.png)
 
-6. The boot python script on the BIT shows an upside down video feed, you can fix that as follow:
+6. The boot python script on the BIT shows an upside down video feed. This is because new boards use a reversed connector for the camera so in fact the camera is upside down. You can fix that as follow:
+   * Rotate the board so the buttons are to the right
    * type `pye ("boot.py")`
    * before the while loop, insert `lcd.direction(lcd.YX_LRUD)`
    * press CTRL+S, ENTER, and to exit CTRL+Q
    * press the boot button and now the image is correct! YAY!
 
-![photo_2019-05-24_17-06-33](https://user-images.githubusercontent.com/26075468/58361916-a99d9c80-7e46-11e9-954d-6a9c748e6c21.jpg)
+![good direction](https://user-images.githubusercontent.com/26075468/58364077-54bc4f00-7e63-11e9-8b3d-971d954cdd14.jpg)
 
 Now that your board is up and running, you can go to the sipeed site that'll give more indepth information https://maixpy.sipeed.com/en/get_started/upload_script.html
 
@@ -38,3 +39,4 @@ Now that your board is up and running, you can go to the sipeed site that'll giv
 
 # MaixPy IDE
 Download the latest from http://dl.sipeed.com/MAIX/MaixPy/ide/
+
