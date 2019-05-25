@@ -38,5 +38,7 @@ Now that your board is up and running, you can go to the Sipeed site where you'l
 4. if the boot program doesn't work or you're unable to putty your way in, use [uPyLoader](https://github.com/BetaRavener/uPyLoader/releases), connect to the board and delete `freq.conf`
 
 # MaixPy IDE
-Download the latest from http://dl.sipeed.com/MAIX/MaixPy/ide/
+Use the MaixPy IDE, it's good. http://dl.sipeed.com/MAIX/MaixPy/ide/
 
+# Training your first Neural Network and loading it on the Maix Bit
+https://bbs.sipeed.com/t/topic/682
