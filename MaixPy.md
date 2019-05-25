@@ -1,6 +1,6 @@
 # Use MaixPy
 
-0. because the ribbon cable to the screen is fragile, install your maix Bit on a breadboard and affix the screen to it using [Loctite Mount Putty](https://www.amazon.com/gp/product/B015NGJ7DG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+0. because the ribbon cable to the screen is fragile, install your maix Bit on a breadboard and affix the screen to it using [Loctite Mount Putty](https://www.amazon.com/gp/product/B015NGJ7DG/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) Notice that the image is reversed, we'll fix that later.
 
 ![photo_2019-05-24_15-44-05](https://user-images.githubusercontent.com/26075468/58360125-ced8dd80-7e3b-11e9-8571-6089d40be878.jpg)
 
@@ -22,7 +22,9 @@
    * type `pye ("boot.py")`
    * before the while loop, insert `lcd.direction(lcd.YX_LRUD)`
    * press CTRL+S, ENTER, and to exit CTRL+Q
-   * press the boot button and now the image is correct!
+   * press the boot button and now the image is correct! YAY!
+
+![photo_2019-05-24_17-06-33](https://user-images.githubusercontent.com/26075468/58361916-a99d9c80-7e46-11e9-954d-6a9c748e6c21.jpg)
 
 # Install MaixPy
 
