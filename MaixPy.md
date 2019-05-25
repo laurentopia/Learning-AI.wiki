@@ -35,3 +35,6 @@ Now that your board is up and running, you can go to the sipeed site that'll giv
 2. Download Kflash_gui that'll allow you to flash the MAIX https://github.com/sipeed/kflash_gui/releases
 3. launch kflash_gui, set the com port to your CH340 (COM5), change baudrate to 2000000 and open one of the .bin files, press the big blue DOWNLOAD button and wait.
 4. if the boot program doesn't work or you're unable to putty your way in, use [uPyLoader](https://github.com/BetaRavener/uPyLoader/releases), connect to the board and delete `freq.conf`
+
+# MaixPy IDE
+Download the latest from http://dl.sipeed.com/MAIX/MaixPy/ide/
