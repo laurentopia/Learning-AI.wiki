@@ -12,9 +12,9 @@ It's suitable for mountain trail following since there is a clear visual formed 
 
 In case the pedestrian camera method doesn't work I reinstalled unity to use it as a NN gym. For a newcomer to AI, [Unity-ML](https://github.com/Unity-Technologies/ml-agents) is pretty awesome. Just seeing paddles learn to balance a ball on a 600$ desktop computer is amazing.
 
-> **In unity, toggle Control in Academy, put in the learning brain**
-> **In Conda `activate ml-agent` `cd ml-agents-0.8.0` `mlagents-learn config/trainer_config.yaml --run-id=firstRun --train`**
-> **In Unity press play and it'll train the NN, once it's finished, copy the trained model inside unity /TFModels and connect that in the learning brain of the agent then toggle off Control in Academy**
+* **In unity, toggle Control in Academy, put in the learning brain**
+* **In Conda `activate ml-agent` `cd ml-agents-0.8.0` `mlagents-learn config/trainer_config.yaml --run-id=firstRun --train`**
+* **In Unity press play and it'll train the NN, once it's finished, copy the trained model inside unity /TFModels and connect that in the learning brain of the agent then toggle off Control in Academy**
 
 Then I noticed that microsoft has a drone sim autopilot project here https://github.com/Microsoft/AirSim/blob/master/Unity/README.md
 
