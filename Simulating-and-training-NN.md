@@ -10,7 +10,7 @@ It's suitable for mountain trail following since there is a clear visual formed 
 
 # Using unity
 
-In case the pedestrian camera method doesn't work I reinstalled unity to use it as a NN gym. For a newcomer to AI, [Unity-ML](https://github.com/Unity-Technologies/ml-agents) is pretty awesome. Just seeing paddles learn to balance a ball on a 600$ desktop computer is amazing.
+In case the pedestrian camera method doesn't work I reinstalled unity to use it as a NN gym. For a newcomer to AI, [Unity-ML](https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Basic-Guide.md) is pretty awesome. Just seeing paddles learn to balance a ball on a 600$ desktop computer is amazing.
 
 * **In unity, toggle Control in Academy, put in the learning brain**
 * **In Conda `activate ml-agent` `cd ml-agents-0.8.0` `mlagents-learn config/trainer_config.yaml --run-id=firstRun --train`**
