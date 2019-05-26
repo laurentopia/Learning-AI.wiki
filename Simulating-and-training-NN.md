@@ -19,3 +19,5 @@ In case the pedestrian camera method doesn't work I reinstalled unity to use it 
 Then I noticed that microsoft has a drone sim autopilot project here https://github.com/Microsoft/AirSim/blob/master/Unity/README.md
 
 I'll dig into how the NN are trained and what they look like inside, if they can be accelerated by the K210 and I figure out a pipeline between Unity-ML and the K210 then we're in business, otherwise I'll revert back to a taking videos inside the CG forest of [Fontainebleau](https://github.com/Unity-Technologies/FontainebleauDemo) made by the Paris team and training the mobilenet classifier above.
+
+![](https://raw.githubusercontent.com/Unity-Technologies/FontainebleauDemo/master/Documentation/Images/3.PNG)
