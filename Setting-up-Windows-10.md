@@ -5,7 +5,7 @@ The summary:
 - launch Anaconda Prompt
 - `conda create --name tf_gpu tensorflow-gpu`
 - `conda activate tf_gpu`
-- `conda install keras`, `conda install matplotlib`, `conda install pandas`
+- `conda install keras`, `conda install matplotlib`, `conda install pandas`, `conda install pillow`
 - install Visual Code https://code.visualstudio.com/download
 - setup Visual Code
 	- create a folder and a test.py file
