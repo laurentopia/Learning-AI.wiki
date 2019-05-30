@@ -7,7 +7,7 @@ The summary:
 - install Visual Code https://code.visualstudio.com/download
 - setup Visual Code
 	- create a folder and a test.py file
-	- launch Visual Code from a conda prompt 'conda run -n tf_gpu code'
+	- launch Visual Code from a conda prompt `conda run -n tf_gpu code`
 	- open file with code from the context menu
 	- there will be a message on the left pane of code, accept to open the folder, this will become your Code project
 	- code will also suggest to install the python extension, do it
