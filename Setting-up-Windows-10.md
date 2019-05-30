@@ -3,9 +3,7 @@ Don't hurt yourself with `pip`, instead use `conda`, it's fully automated and cp
 The summary:
 - install miniconda https://repo.continuum.io/miniconda/Miniconda3-4.6.14-Windows-x86_64.exe or anaconda https://repo.anaconda.com/archive/Anaconda3-2019.03-Windows-x86_64.exe
 - launch Anaconda Prompt
-- `conda create --name tf_gpu tensorflow-gpu`
-- `conda activate tf_gpu`
-- `conda install keras`, `conda install matplotlib`, `conda install pandas`, `conda install pillow`
+- `conda create -y --name tf_gpu tensorflow-gpu & conda activate tf_gpu & conda install -y keras & conda install -y matplotlib & conda install -y pandas & conda install -y pillow`
 - install Visual Code https://code.visualstudio.com/download
 - setup Visual Code
 	- create a folder and a test.py file
