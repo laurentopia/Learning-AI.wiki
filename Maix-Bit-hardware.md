@@ -1,6 +1,6 @@
 The Maix bit is a LOT for the money.
 
-# Things to know
+# SD card
 Only SD card below <32GB work well. This is due to a bug in micropython FS which can't handle exFAT
 When inserting an SD card, the boot.py from the SD is the one that's launched
 SD card file operations are rougly 1000x faster than flash so loading a 2MB model to SRAM is instant
