@@ -15,4 +15,8 @@ The summary:
 	
 IDE and traing are now working. After all that, you restart and from that point onwards you won't have to launch code from conda prompt.
 
-After that, it is recommended to activate Linux for Windows, install Ubuntu and from Conda console in admin more, run bash because some of the k210 stuff is linux only.
+## OPTIONAL
+K210 tools to convert .h5 into .kmodel are mostly linux so it makes your life easier to have linux on your windows machine. 
+- activate Linux for Windows `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+- install Ubuntu
+- run an admin bash console and [install conda](https://www.digitalocean.com/community/tutorials/how-to-install-anaconda-on-ubuntu-18-04-quickstart) and from Conda launch this `conda install tensorflow-gpu & conda install -y keras & conda install -y matplotlib & conda install -y pandas & conda install -y pillow` this will make your conversions of `.h5` to `.kmodel` easier
