@@ -13,5 +13,6 @@ The summary:
 	- code will also suggest to install the python extension, do it
 	- when this is done, in the lower left corner there is the python version and Conda environment, select `('tf_gpu':conda)`
 	
-DONE!
-After all that, you restart and from that point onwards you won't have to launch code from conda prompt. 
+IDE and traing are now working. After all that, you restart and from that point onwards you won't have to launch code from conda prompt.
+
+After that, it is recommended to activate Linux for Windows, install Ubuntu and from Conda console in admin more, run bash because some of the k210 stuff is linux only.
